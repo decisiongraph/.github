@@ -18,6 +18,10 @@ Decision Graph (`dg`) is a CLI tool that creates a knowledge graph of decisions,
 # Install via Homebrew
 brew install decisiongraph/tap/dg
 
+# Or with Nix flake
+nix flake init -t github:decisiongraph/dg
+devenv shell
+
 # Initialize in your project
 dg init
 
